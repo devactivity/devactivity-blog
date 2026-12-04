@@ -1,6 +1,10 @@
 {
-  "checkedAt": "2026-12-03T11:58:41.502Z",
+  "checkedAt": "2026-12-04T07:46:00.019Z",
   "channelId": "UCyAnKNcVOr6SWJGIlHh6TMQ",
   "live": null,
-  "upcoming": null
+  "upcoming": {
+    "videoId": "BNwTVRhSimY",
+    "title": "BitTorrent Download Session  - Part 7",
+    "url": "https://www.youtube.com/watch?v=BNwTVRhSimY"
+  }
 }
